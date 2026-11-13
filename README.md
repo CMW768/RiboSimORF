@@ -9,15 +9,6 @@ RiboSimORF generates simulated Ribo-seq **FASTQ**, per-ORF **Ground Truth**, and
 - This is a **release candidate for private lab validation**, not yet a publicly licensed distribution. Review provenance, licenses, and permission to redistribute the literature-derived catalog before publication.
 - The original, regression-tested simulation equations are kept unchanged as packaged legacy components.
 
-## Prepare source checkout once (maintainer)
-
-In the project directory that already contains `legacy/`, `config/`, `reference/human/`, and `src/ribosimorf/`:
-
-```bash
-bash scripts/prepare_package_data.sh
-python -m pip install -e .
-```
-
 ## Use
 
 ```bash
