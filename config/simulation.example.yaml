@@ -1,0 +1,55 @@
+# RiboSimORF simulation configuration
+
+# 1. Reference and sampling
+species: human
+seed: 1
+total_orfs: 10000
+
+# 2. ORF composition (absolute counts)
+orf_counts:
+  canonical_CDS: 4500
+  uORF: 2800
+  uoORF: 0
+  intORF: 600
+  dORF: 400
+  doORF: 0
+  lncRNA: 1700
+  processed_transcript: 0
+
+# 3. Translation activity
+active_fraction: 0.50
+
+# 4. RPF coverage (reads per codon)
+coverage:
+  active:
+    high: 5.0
+    medium: 1.0
+    low: 0.2
+  active_proportions: [0.30, 0.50, 0.20]
+  inactive: 0.3
+
+# 5. Three-nucleotide periodicity
+periodicity:
+  active: [0.80, 0.10, 0.10]
+  inactive: [0.3333, 0.3333, 0.3334]
+
+# 6. Ribosome pausing
+pause:
+  enabled: true
+  fraction: 0.05
+  enrichment: 5.0
+  apply_to: active
+
+# 7. Dropout and background noise
+dropout_fraction: 0.15
+background_fraction: 0.05
+
+# 8. Sequencing parameters
+read_lengths: [27, 28, 29, 30]
+psite_jitter: [0.04, 0.92, 0.04]
+sequencing_error_rate: 0.001
+
+# 9. Output
+output_format: fastq
+generate_truth: true
+generate_qc_report: true

@@ -1,0 +1,33 @@
+# Python caches and environments
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.conda/
+
+# Build and distribution outputs
+build/
+dist/
+*.whl
+*.tar.gz
+
+# Simulator outputs and validation artifacts
+dev_*_seed*/
+*.fastq
+*.fastq.gz
+.audit/
+.export_validation/
+.regression_validation/
+
+# Local development history and staged patches
+.upgrade_backups/
+_stage5_setup/
+*.bak
+*.zip
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

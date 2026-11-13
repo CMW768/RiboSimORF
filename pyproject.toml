@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ribosimorf"
+version = "0.1.0rc1"
+description = "Sequence-level Ribo-seq simulation with known ORF translation-state truth"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.23", "PyYAML>=6"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: POSIX :: Linux",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+
+[project.scripts]
+ribosimorf = "ribosimorf.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["ribosimorf*"]
+
+[tool.setuptools.package-data]
+ribosimorf = ["legacy/*.py", "config/*.yaml", "reference/human/*.gz"]
